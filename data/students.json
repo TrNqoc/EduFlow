@@ -1,0 +1,57 @@
+{
+  "students": [
+    {
+      "id": "student-001",
+      "name": "Nguyễn Minh Tuấn",
+      "grade": 12,
+      "targetScore": 8.5,
+      "examResults": [
+        {
+          "id": "result-001",
+          "studentId": "student-001",
+          "subject": "math",
+          "examName": "Kiểm tra 15 phút - Hàm số",
+          "score": 6.0,
+          "maxScore": 10,
+          "date": "2024-03-10T08:00:00Z",
+          "weakTopics": ["Hàm số bậc hai", "Đồ thị hàm số"],
+          "strongTopics": ["Tập xác định"],
+          "aiFeedback": "Học sinh nắm tốt phần tập xác định nhưng còn yếu về đồ thị.",
+          "answers": [
+            {
+              "questionId": "q1",
+              "question": "Tìm tập xác định của f(x) = √(x-2)",
+              "studentAnswer": "[2; +∞)",
+              "correctAnswer": "[2; +∞)",
+              "isCorrect": true,
+              "topic": "Tập xác định",
+              "points": 2
+            },
+            {
+              "questionId": "q2",
+              "question": "Vẽ đồ thị y = x² - 2x + 1",
+              "studentAnswer": "Parabol đỉnh (1,0) hướng lên",
+              "correctAnswer": "Parabol đỉnh (1,0) hướng lên, cắt Ox tại x=1",
+              "isCorrect": false,
+              "topic": "Đồ thị hàm số",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "result-002",
+          "studentId": "student-001",
+          "subject": "math",
+          "examName": "Kiểm tra 1 tiết - Đạo hàm",
+          "score": 7.0,
+          "maxScore": 10,
+          "date": "2024-03-20T08:00:00Z",
+          "weakTopics": ["Đạo hàm hàm hợp"],
+          "strongTopics": ["Quy tắc tính đạo hàm", "Ứng dụng đạo hàm"],
+          "aiFeedback": "Tiến bộ rõ rệt. Cần ôn thêm đạo hàm hàm hợp.",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}
